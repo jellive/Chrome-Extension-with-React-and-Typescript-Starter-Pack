@@ -4,6 +4,9 @@
 .firebase/
 dist
 src/popup/build
+src/popup/dist
+extension.zip
+
 # dependencies
 node_modules
 
@@ -56,9 +59,18 @@ lib-cov
 
 # Coverage directory used by tools like istanbul
 coverage
+.coverage
 
 # nyc test coverage
 .nyc_output
+
+# Vitest
+.vitest
+
+# Playwright
+playwright-report
+test-results
+.playwright
 
 # Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
 .grunt

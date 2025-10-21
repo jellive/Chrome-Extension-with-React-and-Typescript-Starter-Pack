@@ -1,13 +1,23 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "target": "es5",
-    "module": "commonjs",
-    "sourceMap": false,
-    "types": ["@types/chrome", "node"],
-    "typeRoots": ["node_modules/@types"],
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM"],
     "moduleResolution": "node",
-    "lib": ["es2017", "dom"]
+    "resolveJsonModule": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "sourceMap": true,
+    "types": ["chrome", "node"],
+    "typeRoots": ["node_modules/@types"],
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
   },
-  "include": ["src/background", "src/contentscript"]
+  "include": ["src/background", "src/contentscript"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
 }
